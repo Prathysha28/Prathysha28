@@ -24,6 +24,28 @@ I'm an Artificial Intelligence and Data Science student passionate about explori
 - Explore AI applications in Aerospace and Aviation.
 - Contribute to innovative technology solutions.
 
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+- Python
+- JavaScript
+- SQL
+
+**Web Development**
+- HTML5
+- CSS3
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+**Currently Exploring**
+- Artificial Intelligence
+- Machine Learning
+- Full-Stack Development
+- React Native
+
 ### 📫 Connect With Me
 - GitHub: https://github.com/prathysha28
 
