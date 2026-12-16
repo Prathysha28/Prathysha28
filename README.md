@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" />
+</p>
+
 # 👋 Hi, I'm Prathysha!
 
 ### 🚀 Aspiring AI Engineer | B.Tech Artificial Intelligence & Data Science
