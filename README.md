@@ -1,58 +1,48 @@
-# Hi, I'm Prathysha 👋
+# 👋 Hi, I'm Prathysha!
 
-### AI & Data Science Student | Aspiring AI Engineer 🚀
+### 🚀 Aspiring AI Engineer | B.Tech Artificial Intelligence & Data Science
 
-I'm an Artificial Intelligence and Data Science student passionate about exploring technology, building innovative solutions, and continuously learning new skills.
+I am an Artificial Intelligence and Data Science student passionate about technology, innovation, and building solutions that make a difference.
 
-### 💻 Technical Interests
-- Artificial Intelligence & Machine Learning
-- Python Programming
-- Web Development
-- Full-Stack Development
-- Data Science
-- Mobile App Development
+My goal is to become an AI Engineer and explore the applications of Artificial Intelligence in Aerospace and Aviation.
 
-### 🌱 Currently Learning
-- Python
-- HTML, CSS & JavaScript
-- Git & GitHub
-- Machine Learning
+---
 
-### 🎯 My Goals
-- Build real-world technology projects.
-- Develop strong AI and software engineering skills.
-- Explore AI applications in Aerospace and Aviation.
-- Contribute to innovative technology solutions.
+### 👩‍💻 About Me
+
+- 🎓 B.Tech – Artificial Intelligence & Data Science
+- 🤖 Interested in AI, Machine Learning and Data Science
+- 💻 Exploring Web and Full-Stack Development
+- 🌌 Interested in Aerospace and Aviation Technologies
+- 🌱 Continuously learning and building practical projects
 
 ### 🛠️ Technologies & Tools
 
-**Programming Languages**
-- Python
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode](https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode)" /> \</p>
+
+### 📚 Currently Learning
+
+- Python Programming
 - JavaScript
-- SQL
-
-**Web Development**
-- HTML5
-- CSS3
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-
-**Currently Exploring**
-- Artificial Intelligence
-- Machine Learning
 - Full-Stack Development
-- React Native
+- Artificial Intelligence & Machine Learning
+- Software Development
 
-### 📫 Connect With Me
-- GitHub: https://github.com/prathysha28
+### 🎯 My Vision
+
+To develop intelligent technologies that contribute to the future of Aerospace, Aviation and Space exploration.
+
+### 🌐 Connect With Me
+
+- GitHub: [@prathysha28](https://github.com/prathysha28)
 
 ---
-*Learn • Build • Grow • Achieve* ✨
 
-### 💻 My Tech Stack
+### ✨ My Motto
+
+**Learn Continuously. Build Meaningfully. Innovate Fearlessly.**
+
+
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode" />
