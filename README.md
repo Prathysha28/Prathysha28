@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="profile-banner.png.png" width="100%" />
+ <p align="center">
+  <img src="profile-banner.png.png" width="100%" alt="Prathysha's Profile Banner" />
 </p>
 
 # 👋 Hi, I'm Prathysha!
@@ -8,19 +8,27 @@
 
 I am an Artificial Intelligence and Data Science student passionate about technology, innovation, and building solutions that make a difference.
 
-My goal is to become an AI Engineer and explore the applications of Artificial Intelligence in Aerospace and Aviation.
+My goal is to become an AI Engineer and explore the applications of Artificial Intelligence in Aerospace, Aviation, and Space technologies.
 
 ---
 
 ### 👩‍💻 About Me
 
 - 🎓 B.Tech – Artificial Intelligence & Data Science
-- 🤖 Interested in AI, Machine Learning and Data Science
+- 🤖 Interested in AI, Machine Learning, and Data Science
 - 💻 Exploring Web and Full-Stack Development
-- 🌌 Interested in Aerospace and Aviation Technologies
+- 🌌 Interested in Aerospace, Aviation, and Space Technologies
 - 🌱 Continuously learning and building practical projects
 
+---
+
 ### 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode" />
+</p>
+
+---
 
 ### 📚 Currently Learning
 
@@ -30,29 +38,27 @@ My goal is to become an AI Engineer and explore the applications of Artificial I
 - Artificial Intelligence & Machine Learning
 - Software Development
 
+---
+
 ### 🎯 My Vision
 
-To develop intelligent technologies that contribute to the future of Aerospace, Aviation and Space exploration.
+To develop intelligent technologies that contribute to the future of Aerospace, Aviation, and Space exploration.
+
+---
 
 ### 🌐 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/prathysha-babu-b-b08b1336a/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
   </a>
-  <a href="https://github.com/prathysha28">
-    <img src="https://skillicons.dev/icons?i=github" width="40"/>
+  <a href="https://github.com/Prathysha28">
+    <img src="https://skillicons.dev/icons?i=github" width="40" />
   </a>
 </p>
 
+---
 
 ### ✨ My Motto
 
 **Learn Continuously. Build Meaningfully. Innovate Fearlessly.**
-
-
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode" />
-</p>
-
