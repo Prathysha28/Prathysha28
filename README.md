@@ -22,8 +22,6 @@ My goal is to become an AI Engineer and explore the applications of Artificial I
 
 ### 🛠️ Technologies & Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode](https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode)" /> \</p>
-
 ### 📚 Currently Learning
 
 - Python Programming
