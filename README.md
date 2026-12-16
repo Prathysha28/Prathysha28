@@ -38,9 +38,15 @@ To develop intelligent technologies that contribute to the future of Aerospace, 
 
 ### 🌐 Connect With Me
 
-- GitHub: [@prathysha28](https://github.com/prathysha28)
+<p align="left">
+  <a href="https://www.linkedin.com/in/prathysha-babu-b-b08b1336a/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
+  </a>
+  <a href="https://github.com/prathysha28">
+    <img src="https://skillicons.dev/icons?i=github" width="40"/>
+  </a>
+</p>
 
----
 
 ### ✨ My Motto
 
