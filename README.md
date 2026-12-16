@@ -51,3 +51,10 @@ I'm an Artificial Intelligence and Data Science student passionate about explori
 
 ---
 *Learn • Build • Grow • Achieve* ✨
+
+### 💻 My Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode" />
+</p>
+
